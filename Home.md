@@ -12,6 +12,7 @@ Hệ thống được thiết kế với phong cách học thuật hiện đại
 - [Hướng Dẫn Soạn Thảo Toán Học LaTeX](Huong-Dan-Latex)
 - [Kiến Trúc Hệ Thống & Quản Lý Dữ Liệu](Kien-Truc-He-Thong)
 - [Hướng Dẫn Cài Đặt, Cấu Hình & Triển Khai](Huong-Dan-Cai-Dat-Va-Deploy)
+- [Chính Sách Bảo Mật (Security Policy)](Bao-Mat)
 
 ---
 

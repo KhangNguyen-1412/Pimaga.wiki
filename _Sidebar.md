@@ -4,6 +4,7 @@
 - **[Hướng Dẫn Gõ LaTeX](Huong-Dan-Latex)**
 - **[Kiến Trúc Hệ Thống](Kien-Truc-He-Thong)**
 - **[Cài Đặt & Triển Khai](Huong-Dan-Cai-Dat-Va-Deploy)**
+- **[Chính Sách Bảo Mật](Bao-Mat)**
 
 ---
 
